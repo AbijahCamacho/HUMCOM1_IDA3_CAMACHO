@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroTrade - Aircraft Submission</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">AERO TRADE</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="welcome.html">Welcome</a>
+            <a href="menu.html">Menu</a>
+            <a href="aircraft.html">Aircraft</a>
+            <a href="submit.html">Submit</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+    <main>
+        <section class="form-section">
+            <h2 class="section-title">AIRCRAFT SUBMISSION FORM</h2>
+            <p>Fill out the form if you are interested in buying, selling, or trading.</p>
+            <form id="aircraftForm" action="thank-you.html" method="get">
+                <label for="fullName">FULL NAME</label>
+                <input id="fullName" name="fullName" type="text" placeholder="Enter your full name" required>
+                <label for="email">EMAIL ADDRESS</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email address" required>
+                <label for="phone">CONTACT NUMBER</label>
+                <input id="phone" name="phone" type="tel" placeholder="Enter your contact number" required>
+                <button type="submit" class="btn">SUBMIT</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
